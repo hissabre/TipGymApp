@@ -1,14 +1,14 @@
 # TIP
 
-TIP is a personal workout app that runs in your phone's browser and installs to your home screen. Version 1.0.
+TIP is a personal training app that runs in your phone's browser and installs to your home screen. Version 1.1.
 
-- 261 animated exercises: free weights, machines, cables, bands, bodyweight, cardio, mobility, stretching and yoga
-- Train now: pick a body part, your equipment and the minutes; the workout builds itself; swap anything
-- Follow along: guided sets, a rest timer, a progress staircase, a screen that stays on, and a touch lock
-- Plans: 9 multi-week programs that add load, reps or time from what you log
-- Stretch: guided sessions with animated poses and steps
-- Photos: weekly progress photos with an alignment guide, a before/after slider and a timelapse
-- Progress: XP levels, badges, streaks, strength levels for your body weight, a calendar, "weight moved" comparisons, and recovery and strain from Apple Health
+- **Today:** who you're becoming, today's one session with a big Start button, your daily promises, recovery, and a one-line week review
+- **Goals:** HYROX (Open, Pro, Doubles), 5K to marathon, ultras (50K, 50 mi, 100K), Spartan races and 75 Hard. Four quick questions, an honest check of whether your date is realistic, then a phased week-by-week plan on the days you choose
+- **75 Hard:** the daily checklist with strict restart rules, an optional 2-week ramp, and auto-ticks from your workouts and photos
+- **Identity:** every kept day is a vote; stages from Deciding to It's who you are; "never miss twice" nudges
+- **Visuals:** real start/end photos for about 200 exercises (free-exercise-db, public domain) and a shaded 3D figure you can turn for everything else, including yoga poses
+- **Train:** build a workout by body part, gear and minutes; guided stretching; the full library
+- **Progress:** XP levels, badges, strength levels, calendar, photos, recovery and strain from Apple Health
 
 All data stays on your phone. Nothing is uploaded.
 
@@ -28,7 +28,7 @@ It opens full-screen with the TIP icon and keeps working offline after the first
 
 ## Updating
 
-Upload the new `index.html` over the old one. To make phones pick it up right away, change `tip-v1` to `tip-v2` in `sw.js` and upload that too.
+Upload the new `index.html` over the old one. To make phones pick it up right away, bump the number in `tip-v6` in `sw.js` (for example to `tip-v7`) and upload that too.
 
 ## Your data
 

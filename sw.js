@@ -1,5 +1,5 @@
 // TIP offline support: serve the app from cache, refresh it in the background.
-const CACHE = 'tip-v5';
+const CACHE = 'tip-v6';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/favicon.svg'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -12,7 +12,8 @@ self.addEventListener('fetch', e => {
   e.respondWith(
     caches.match(e.request).then(hit => {
       const net = fetch(e.request).then(res => {
-        if (res.ok && (new URL(e.request.url).origin === location.origin || e.request.url.includes('fonts.g'))) {
+        const u = e.request.url;
+        if ((res.ok && (new URL(u).origin === location.origin || u.includes('fonts.g'))) || (res.type === 'opaque' && u.includes('raw.githubusercontent.com/yuhonas/free-exercise-db'))) {
           const copy = res.clone();
           caches.open(CACHE).then(c => c.put(e.request, copy));
         }
